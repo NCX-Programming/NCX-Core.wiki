@@ -3,6 +3,7 @@
 |Version       |Can Update to  |
 |--------------|---------------|
 |1.0 - 2.2     | 1.1 - 2.3     |
-|2.3           | 2.4 <         |
+|2.3           | 2.4           |
+|2.4           | 2.5 <         |
 
 If you need to update to the latest from an incompatible version, you will need to uninstall the program and install the latest from GitHub. While there is a chance the update could work correctly, it is **not** recommended.
