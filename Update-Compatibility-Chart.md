@@ -1,4 +1,4 @@
-## Some older versions are not able to update to the latest.
+## Some older versions are not able to update to the latest release. Check compatibility here before updating
 
 |Version       |Can Update to  |
 |--------------|---------------|
