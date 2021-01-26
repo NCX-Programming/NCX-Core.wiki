@@ -1,2 +1,2 @@
 ## Welcome to the NCX-Core wiki!
-We're perpetually under construction, but the pages available should be up to date. See something that's incorrect? Just submit an issue with the "Wiki Improvement/Fix" tag.
+We're perpetually under construction, but the pages available should be up to date. See something that's incorrect? Just submit an issue with the "wiki improvement" tag.
